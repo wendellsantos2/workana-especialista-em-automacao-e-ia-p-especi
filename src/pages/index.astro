@@ -1,0 +1,34 @@
+---
+import '../styles/global.css';
+
+const title = "Especialista em Automação e Ia para Ecossistema de Clínica Médica";
+const technology = "python";
+const description = "Buscamos um desenvolvedor ou especialista em automação e Inteligência Artificial para estruturar e integrar o ecossistema operacional, de relacionamento e financeiro/fiscal de uma clínica médica enxuta, composta por dois médicos e três secretárias. O objetivo principal é conectar e automatizar fluxos de trabalho entre as ferramentas existentes, incluindo Google Workspace, WhatsApp e nossas três ferramentas de IA já assinadas (Gemini, Claude e Grok). O projeto visa criar uma operação fluida, totalmente auditável e fácil de operar pelas três secretárias no dia a dia, sem a necessidade de desenvolver um software médico do zero. O profissional será responsável por analisar os processos atuais, propor soluções de integração e implementar as automações necessárias para otimizar a eficiência e a comunicação interna e externa da clínica.Categoria: TI e ProgramaçãoSubcategoria: Inteligência ArtificialTamanho do projeto: Grande";
+---
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main class="container">
+      <span class="badge">{technology} • Astro</span>
+      <h1>{title}</h1>
+      <p class="description">{description}</p>
+      <div class="actions">
+        <button id="demo-btn" type="button">Testar Protótipo</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script>
+      document.getElementById('demo-btn')?.addEventListener('click', () => {
+        const status = document.getElementById('status');
+        if (status) {
+          status.textContent = 'Protótipo Astro ativo e pronto para demonstração!';
+        }
+      });
+    </script>
+  </body>
+</html>
