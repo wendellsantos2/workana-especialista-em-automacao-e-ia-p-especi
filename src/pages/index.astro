@@ -1,33 +1,159 @@
----
+--- 
 import '../styles/global.css';
-
-const title = "Especialista em Automação e Ia para Ecossistema de Clínica Médica";
-const technology = "python";
-const description = "Buscamos um desenvolvedor ou especialista em automação e Inteligência Artificial para estruturar e integrar o ecossistema operacional, de relacionamento e financeiro/fiscal de uma clínica médica enxuta, composta por dois médicos e três secretárias. O objetivo principal é conectar e automatizar fluxos de trabalho entre as ferramentas existentes, incluindo Google Workspace, WhatsApp e nossas três ferramentas de IA já assinadas (Gemini, Claude e Grok). O projeto visa criar uma operação fluida, totalmente auditável e fácil de operar pelas três secretárias no dia a dia, sem a necessidade de desenvolver um software médico do zero. O profissional será responsável por analisar os processos atuais, propor soluções de integração e implementar as automações necessárias para otimizar a eficiência e a comunicação interna e externa da clínica.Categoria: TI e ProgramaçãoSubcategoria: Inteligência ArtificialTamanho do projeto: Grande";
 ---
 
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title}</title>
+    <title>Especialista em Automação e IA para Clínicas Médicas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <main class="container">
-      <span class="badge">{technology} • Astro</span>
-      <h1>{title}</h1>
-      <p class="description">{description}</p>
-      <div class="actions">
-        <button id="demo-btn" type="button">Testar Protótipo</button>
+    <header class="site-header">
+      <div class="container header-content">
+        <a href="/" class="logo">Clínica IA</a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#sobre">Sobre o Projeto</a></li>
+            <li><a href="#ferramentas">Ferramentas</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
       </div>
-      <p id="status" class="status" aria-live="polite"></p>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="container text-center">
+          <span class="badge">TI e Programação • IA • Projeto Grande</span>
+          <h1>Revolucione a Gestão da sua Clínica: Automação e IA</h1>
+          <p class="hero-description">
+            Conectando Google Workspace, WhatsApp e IAs líderes (Gemini, Claude, Grok) para uma operação enxuta, fluida e totalmente auditável.
+          </p>
+          <div class="actions">
+            <a href="#contato" class="button primary">Candidatar-se Agora</a>
+            <button id="demo-btn" type="button" class="button secondary">Ver Protótipo</button>
+          </div>
+          <p id="status" class="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="sobre" class="section-card">
+        <div class="container">
+          <h2><span class="icon">✨</span> Sobre o Projeto</h2>
+          <p>
+            Buscamos um talento em automação e Inteligência Artificial para reestruturar e integrar o ecossistema operacional, de relacionamento e financeiro/fiscal de uma <strong>clínica médica moderna e enxuta</strong>. Composta por dois médicos e três secretárias, a clínica visa otimizar cada etapa do seu fluxo de trabalho.
+          </p>
+          <p>
+            Nosso objetivo é criar uma operação ágil, totalmente auditável e incrivelmente fácil de operar pelas secretárias, sem a complexidade de desenvolver um software médico do zero. O foco é na sinergia entre as ferramentas existentes e a inteligência artificial para maximizar a eficiência.
+          </p>
+          <h3><span class="icon">🔍</span> Responsabilidades Chave:</h3>
+          <ul class="responsibility-list">
+            <li>Analisar processos atuais e identificar pontos de otimização.</li>
+            <li>Propor e desenhar soluções de integração entre sistemas.</li>
+            <li>Implementar automações inteligentes para otimizar fluxos de trabalho.</li>
+            <li>Treinar a equipe para o uso eficiente das novas soluções.</li>
+            <li>Garantir a auditabilidade e escalabilidade das operações.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="ferramentas" class="section-card">
+        <div class="container">
+          <h2><span class="icon">🛠️</span> Ferramentas e Ecossistema</h2>
+          <p>Este projeto se baseia na integração e automação de ferramentas já em uso, potencializando-as com inteligência artificial de ponta:</p>
+          <div class="tools-grid">
+            <div class="tool-item">
+              <img src="https://img.icons8.com/color/48/google-workspace.png" alt="Google Workspace Icon" loading="lazy" />
+              <span>Google Workspace</span>
+              <p>Email, Calendário, Drive, Docs para colaboração e organização.</p>
+            </div>
+            <div class="tool-item">
+              <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="WhatsApp Icon" loading="lazy" />
+              <span>WhatsApp Business</span>
+              <p>Comunicação direta com pacientes e automação de mensagens.</p>
+            </div>
+            <div class="tool-item">
+              <img src="https://img.icons8.com/color/48/gemini.png" alt="Gemini AI Icon" loading="lazy" />
+              <span>Google Gemini</span>
+              <p>Assistência inteligente para textos, análises e tarefas diárias.</p>
+            </div>
+            <div class="tool-item">
+              <img src="https://img.icons8.com/color/48/claude-ai.png" alt="Claude AI Icon" loading="lazy" />
+              <span>Anthropic Claude</span>
+              <p>Processamento de linguagem natural avançado e sumarização.</p>
+            </div>
+            <div class="tool-item">
+              <img src="https://img.icons8.com/color/48/grok.png" alt="Grok AI Icon" loading="lazy" />
+              <span>Grok (xAI)</span>
+              <p>Integrações de IA inovadoras para respostas e insights rápidos.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="beneficios" class="section-card">
+        <div class="container">
+          <h2><span class="icon">🌟</span> Benefícios para a Clínica</h2>
+          <ul class="benefits-list">
+            <li><span class="icon-small">🚀</span> <strong>Eficiência Operacional:</strong> Redução drástica de tarefas manuais e repetitivas.</li>
+            <li><span class="icon-small">💬</span> <strong>Comunicação Otimizada:</strong> Respostas rápidas e personalizadas a pacientes via IA e WhatsApp.</li>
+            <li><span class="icon-small">📊</span> <strong>Gestão Simplificada:</strong> Fluxos de trabalho integrados e automatizados, fáceis de operar.</li>
+            <li><span class="icon-small">🛡️</span> <strong>Operação Auditável:</strong> Garanta conformidade e rastreabilidade de todas as ações.</li>
+            <li><span class="icon-small">📈</span> <strong>Tomada de Decisão:</strong> Dados mais acessíveis para insights estratégicos.</li>
+            <li><span class="icon-small">💖</span> <strong>Foco no Paciente:</strong> Libere a equipe para um atendimento mais humano e de qualidade.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contato" class="section-card cta-section">
+        <div class="container text-center">
+          <h2>Pronto para Transformar a Gestão da sua Clínica?</h2>
+          <p>Se você é um especialista em automação e IA e tem experiência em integrar ecossistemas de software, queremos te conhecer!</p>
+          <a href="mailto:contato@clinicamedica.com" class="button primary large">Entre em Contato Agora</a>
+          <p class="small-text">Ou ligue para: (11) 98765-4321</p>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container text-center">
+        <p>&copy; 2024 Clínica Médica Otimizada. Todos os direitos reservados.</p>
+        <p>Desenvolvido com Astro</p>
+      </div>
+    </footer>
+
     <script>
-      document.getElementById('demo-btn')?.addEventListener('click', () => {
-        const status = document.getElementById('status');
-        if (status) {
-          status.textContent = 'Protótipo Astro ativo e pronto para demonstração!';
+      const demoButton = document.getElementById('demo-btn');
+      const statusElement = document.getElementById('status');
+
+      demoButton?.addEventListener('click', () => {
+        if (statusElement) {
+          statusElement.textContent = 'Iniciando simulação de automações...';
+          statusElement.classList.add('active');
+          setTimeout(() => {
+            statusElement.textContent = 'Integrações Google Workspace, WhatsApp e IAs (Gemini, Claude, Grok) ativas!';
+            statusElement.classList.remove('active');
+            statusElement.classList.add('success');
+          }, 2000);
+          setTimeout(() => {
+            statusElement.textContent = '';
+            statusElement.classList.remove('success');
+          }, 5000);
         }
+      });
+
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          document.querySelector(this.getAttribute('href'))?.scrollIntoView({
+            behavior: 'smooth'
+          });
+        });
       });
     </script>
   </body>
